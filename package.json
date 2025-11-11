@@ -1,0 +1,25 @@
+{
+  "name": "jetbrains-new-ui-dark",
+  "publisher": "chenxiang0010",
+  "displayName": "JetBrains New UI Dark",
+  "description": "",
+  "version": "1.0.0",
+  "author":"chenxiang0010 <chenxiang0010@outlook.com>",
+  "repository":"https://github.com/chenxiang0010/jetbrains-new-ui-dark",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon":"./assets/logo.png",
+  "contributes": {
+    "themes": [
+      {
+        "label": "JetBrains New UI Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jetbrains-dark-theme.json"
+      }
+    ]
+  }
+}
